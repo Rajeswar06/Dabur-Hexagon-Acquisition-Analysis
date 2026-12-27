@@ -3,7 +3,7 @@
 **Integrated three-statement forecast · 10-year DCF · Comparable companies · Buy-side M&A simulation**  
 Gavidi Rajeswar · IIT Kharagpur · Valuation date 4 December 2026
 
-[Download the Excel model](https://github.com/Rajeswar06/Dabur-Hexagon-Acquisition-Analysis/raw/main/Dabur_Hexagon_Acquisition.xlsx) · [Read the two-page investment summary](Dabur_Hexagon_Acquisition.pdf)
+[View the pitch deck](Dabur_Hexagon_Pitchbook.pdf) · [Download PowerPoint](Dabur_Hexagon_Pitchbook.pptx) · [Download the Excel model](https://github.com/Rajeswar06/Dabur-Hexagon-Acquisition-Analysis/raw/main/Dabur_Hexagon_Acquisition.xlsx) · [Read the two-page investment summary](Dabur_Hexagon_Acquisition.pdf)
 
 ## Would Dabur’s distribution network justify paying ₹62.25 per share?
 
@@ -85,6 +85,10 @@ The stress test assumes no new operating cash inflows and reserves funds for nea
 
 The largest upside comes from sustaining FY31 returns on new branded investment. Under that assumption, NPV rises to **+₹5.40 crore**. I would test repeat orders, outlet productivity and premix customer retention before relying on this outcome.
 
+## Buy-side pitch deck
+
+The [11-slide presentation](Dabur_Hexagon_Pitchbook.pdf) connects the standalone valuation to a bid decision. Slides 7–9 trace the gap between the offer and standalone value to the monthly sales each new pharmacy would need to generate. Slides 10–11 compare financing options and set out what a distribution pilot should test. The [editable PowerPoint](Dabur_Hexagon_Pitchbook.pptx) includes speaker notes and model references.
+
 ## Explore the Excel model
 
 1. Change **Transaction Overview → E5** between Base, Bear and Bull. Review the bid ceiling and acquisition NPV.
@@ -92,6 +96,6 @@ The largest upside comes from sustaining FY31 returns on new branded investment.
 3. Review **WACC**, **DCF** and **Relative Valuation** for standalone value and sensitivity checks.
 4. Follow **Acquisition Assumptions → Synergy Analysis → Deal Analysis** for the commercial assumptions, financing alternatives and decision.
 
-The PDF captures the base case. The workbook draws on annual reports, interim financial results, investor presentations, management commentary and peer market data. Customer overlap, outlet sales and integration costs are analyst estimates. This independent student simulation does not represent an announced transaction or investment advice.
+The two-page summary and pitch deck use the base case as their starting point. The workbook draws on annual reports, interim financial results, investor presentations, management commentary and peer market data. Customer overlap, outlet sales and integration costs are analyst estimates. This independent student simulation does not represent an announced transaction or investment advice.
 
 **Related project** · [HUL–GSKCH merger analysis](https://github.com/Rajeswar06/HUL-GSKCH-Merger-Analysis) examines a completed transaction using purchase accounting and post-merger results.
